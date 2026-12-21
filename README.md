@@ -1,9 +1,5 @@
 # Project : CRUD Application Development using Bootstrap & Django
-<<<<<<< HEAD
 ## Date : 19/12/2026
-=======
-## Date : 
->>>>>>> 7b154316c3056fb3c6f72ada7ad848dadd46099b
 ## AIM
 
 To develop a Django-based CRUD web application using Bootstrap to perform Create, Read, Update, and Delete operations on student records.
@@ -169,14 +165,10 @@ To develop a Django-based CRUD web application using Bootstrap to perform Create
 </html>
 
 ```
-## OUTPUT
-![alt text](<Screenshot 2026-12-22 001953.png>)
-=======
-
 
 
 ## OUTPUT
-
+![alt text](<BootApp/Screenshot 2026-12-22 001953.png>)
 ## RESULT
 
 A Django-based CRUD web application was successfully developed using Bootstrap to perform Create, Read, Update, and Delete operations on student records with SQLite as the backend database.
